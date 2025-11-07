@@ -1,0 +1,25 @@
+caption {
+    color: rgb(248, 37, 37);
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    background-color: green;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: rgb(40, 232, 178)
+}
+
+td:hover {
+    background-color: orangered;
+}
